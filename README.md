@@ -80,7 +80,7 @@ Entre marzo de 2025 y febrero de 2026 pasé del servicio social en soporte y des
 
 ## 💬 ¿Creamos algo juntos?
 
-Me interesa colaborar en aplicaciones empresariales, APIs, automatización y proyectos con impacto social o ambiental. Puedes escribirme a [santiagoalanmichel@gmail.com](mailto:santiagoalanmichel@gmail.com) o contactarme por [LinkedIn](https://linkedin.com/in/alan-michel-santiago-serrano-393828285).
+Me interesa colaborar en aplicaciones empresariales, APIs, automatización y proyectos con impacto social o ambiental. Puedes escribirme a [contacto@xiuhcoatltech.com](mailto:contacto@xiuhcoatltech.com) o contactarme por [LinkedIn](https://linkedin.com/in/alan-michel-santiago-serrano-393828285).
 
 <details>
 <summary>📊 Estadísticas públicas de GitHub</summary>
