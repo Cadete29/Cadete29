@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title">
+  <title id="title">Alan Michel Santiago Serrano · Desarrollo Full Stack Jr. y soporte técnico N1</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.5" fill="#23324D"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="230" rx="16" fill="#01071D"/>
+  <rect x="720" width="280" height="230" rx="16" fill="url(#grid)"/>
+  <g fill="none" stroke="#00E5C1" stroke-width="3">
+    <path d="M738 180h66l72-72h124M804 180h72l48-48h76"/>
+    <circle cx="738" cy="180" r="6" fill="#01071D"/>
+    <path stroke="#00EF65" d="M876 180h24l24-24h76"/>
+  </g>
+  <circle cx="876" cy="180" r="6" fill="#00EF65"/>
+  <g font-family="Manrope, Arial, sans-serif">
+    <text x="48" y="57" font-size="19" letter-spacing="3" fill="#00E5C1" font-weight="700">@CADETE29</text>
+    <text x="45" y="121" font-size="52" font-weight="800" fill="#F2F8F7">Alan Michel Santiago Serrano</text>
+    <text x="48" y="181" font-size="28" fill="#A9BCC1">Desarrollador Full Stack Jr.  ·  Soporte técnico N1</text>
+  </g>
+</svg>
