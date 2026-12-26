@@ -1,21 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title">
-  <title id="title">Alan Michel Santiago Serrano · Desarrollo Full Stack Jr. y soporte técnico N1</title>
-  <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1.5" fill="#23324D"/>
-    </pattern>
-  </defs>
-  <rect width="1000" height="230" rx="16" fill="#01071D"/>
-  <rect x="720" width="280" height="230" rx="16" fill="url(#grid)"/>
-  <g fill="none" stroke="#00E5C1" stroke-width="3">
-    <path d="M738 180h66l72-72h124M804 180h72l48-48h76"/>
-    <circle cx="738" cy="180" r="6" fill="#01071D"/>
-    <path stroke="#00EF65" d="M876 180h24l24-24h76"/>
-  </g>
-  <circle cx="876" cy="180" r="6" fill="#00EF65"/>
-  <g font-family="Manrope, Arial, sans-serif">
-    <text x="48" y="57" font-size="19" letter-spacing="3" fill="#00E5C1" font-weight="700">@CADETE29</text>
-    <text x="45" y="121" font-size="52" font-weight="800" fill="#F2F8F7">Alan Michel Santiago Serrano</text>
-    <text x="48" y="181" font-size="28" fill="#A9BCC1">Desarrollador Full Stack Jr.  ·  Soporte técnico N1</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330">
+<title>¡Hola! Soy Alan Michel Santiago Serrano</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#01071D"/><stop offset=".6" stop-color="#0D1830"/><stop offset="1" stop-color="#432082"/></linearGradient>
+<linearGradient id="mint"><stop stop-color="#00E5C1"/><stop offset="1" stop-color="#00EF65"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdf61"/><stop offset="1" stop-color="#ff428c"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="330" rx="22"/></clipPath>
+<style>@media (prefers-reduced-motion:no-preference){#bot{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="330" fill="url(#sky)"/>
+<circle cx="814" cy="159" r="124" fill="url(#sun)"/>
+<path fill="#7850ef" d="M480 330 701 164 797 247 964 109 1100 220V330"/>
+<path fill="#00E5C1" d="M0 291Q200 358 496 293T820 247L1000 165V330H0"/>
+<path fill="#087aa2" d="M0 305Q200 356 510 302T840 255L1000 196V330H0"/>
+<path fill="#0D1830" d="M0 319Q215 354 520 312T850 271L1000 222V330H0"/>
+<path transform="translate(625 53) scale(1)" fill="#ffdf61" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(960 57) scale(0.6)" fill="#00E5C1" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(657 190) scale(1)" fill="#ffdf61" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(590 225) scale(0.6)" fill="#00E5C1" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(935 210) scale(1)" fill="#ffdf61" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(548 90) scale(0.6)" fill="#00E5C1" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(713 40) scale(1)" fill="#ffdf61" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/>
+<g id="bot"><g transform="rotate(8 807 168)" stroke="#01071D" stroke-width="7" stroke-linejoin="round">
+<path d="M810 104V70"/><circle cx="810" cy="65" r="12" fill="#00EF65"/>
+<rect x="708" y="99" width="202" height="126" rx="51" fill="#F2F8F7"/>
+<rect x="725" y="118" width="168" height="87" rx="37" fill="#01071D"/>
+<path d="M751 158q12-25 24 0m67 0q12-25 24 0m-70 16q12 15 24 0" fill="none" stroke="#00E5C1" stroke-linecap="round"/>
+<path d="M738 262h143l18-72H720Z" fill="url(#mint)"/>
+<path d="M724 263h171" stroke-width="12" stroke-linecap="round"/>
+<path d="m793 218-11 9 11 9m32-18 11 9-11 9m-11-23-10 28" fill="none" stroke-width="5"/>
+</g></g>
+<g font-family="Arial,sans-serif" font-weight="bold">
+<text x="48" y="65" font-size="30" fill="#ffdf61">¡Hola! Soy</text>
+<text x="44" y="146" font-size="86" fill="url(#mint)" letter-spacing="-3">Alan Michel</text>
+<text x="48" y="193" font-size="39" fill="#F2F8F7">Santiago Serrano</text>
+<text x="49" y="254" font-size="25" fill="#F2F8F7">Full Stack Jr. <tspan fill="#ff779e"> + </tspan> Soporte técnico N1</text>
+</g></g></svg>
